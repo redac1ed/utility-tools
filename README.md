@@ -67,4 +67,4 @@ This project is open source and available under the MIT License.
 
 ## Author
 
-Created by [redac1ed](https://github.com/redac1ed)
+Created by [redac1ed](https://github.com/redac1ed) and [CloudCompile](https://github.com/CloudCompile).
